@@ -38,7 +38,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.libraryapp.ui.common.ErrorContent
+import com.example.libraryapp.uikit.ErrorContent
+import com.example.libraryapp.uikit.R as UIKitR
 import com.example.libraryapp.core.messageRes
 
 @Composable
@@ -170,7 +171,7 @@ private fun BookList(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(stringResource(error.messageRes()), color = MaterialTheme.colorScheme.error)
-                    TextButton(onClick = onRetry) { Text(stringResource(R.string.retry)) }
+                    TextButton(onClick = onRetry) { Text(stringResource(UIKitR.string.uikit_retry)) }
                 }
             }
         }

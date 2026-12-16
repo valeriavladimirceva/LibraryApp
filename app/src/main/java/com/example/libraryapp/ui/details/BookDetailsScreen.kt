@@ -47,7 +47,7 @@ import androidx.constraintlayout.compose.Dimension
 import androidx.lifecycle.viewmodel.compose.viewModel
 import coil.compose.AsyncImage
 import com.example.libraryapp.R
-import com.example.libraryapp.ui.common.ErrorContent
+import com.example.libraryapp.uikit.ErrorContent
 import com.example.libraryapp.core.messageRes
 
 @OptIn(ExperimentalMaterial3Api::class)
