@@ -14,10 +14,6 @@
     <string name="details_subjects">Жанры</string>
     <string name="details_not_found">Книга не найдена</string>
     <string name="cd_back">Назад</string>
-    <string name="retry">Повторить</string>
-    <string name="error_no_connection">Нет подключения к интернету</string>
-    <string name="error_server">Сервер не отвечает, попробуйте позже</string>
-    <string name="error_unknown">Что-то пошло не так</string>
     <string name="search_hint">Название или автор</string>
     <string name="cd_clear">Очистить поиск</string>
     <string name="settings_title">Настройки поиска</string>
